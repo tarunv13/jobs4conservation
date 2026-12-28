@@ -1,4 +1,500 @@
 {
- "items": [],
- "updated_at": "2026-12-23"
+ "items": [
+  {
+   "title": "Communications Assistant, G6",
+   "url": "https://careers.un.org/jobSearchDescription/287465?language=en",
+   "employer": "United Nations, Department of Global Communications",
+   "location": "New York",
+   "deadline": "2026-12-23",
+   "snippet": "G-6 · Public Information",
+   "source": "un_careers",
+   "score": 56,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 56/100. Strengths: Matches your communication and media work; Skills named: data analysis, stakeholder, monitoring. Check: Short or unpaid terms (intern, temporary); New York: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "united-nations-department-of-global-communications_communications-assistant-g6",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "New York: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 71,
+    "experience": 55,
+    "career": 83,
+    "security": 15
+   },
+   "strengths": [
+    "Matches your communication and media work",
+    "Skills named: data analysis, stakeholder, monitoring"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern, temporary)",
+    "New York: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "6391da97f32c",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "Senior User Research Consultant",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31768387",
+   "employer": "Accelerated Growth AB",
+   "location": "Malmö, Sweden",
+   "deadline": "2026-12-23",
+   "snippet": "About Accelerated Growth Accelerated Growth is a management consultancy based in Malmö and Stockholm, with additional delivery capability through AG LAB in Cluj and Bucharest, Romania. We are around 30 consultants helping large Swedish and international organisations move from s",
+   "source": "platsbanken",
+   "score": 48,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 48/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: qualitative. Check: Short or unpaid terms (intern); Contract length not stated; Asks for 6 years, above your 4: a stretch.",
+   "blockers": [],
+   "key": "accelerated-growth-ab_senior-user-research-consultant",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "FLAG",
+     "note": "Asks for 6 years, above your 4: a stretch"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Malmö, Sweden: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 47,
+    "experience": 50,
+    "career": 71,
+    "security": 25
+   },
+   "strengths": [
+    "Matches your monitoring, evaluation and research work",
+    "Skills named: qualitative"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Asks for 6 years, above your 4: a stretch"
+   ],
+   "id": "cd1ebc3d99a8",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "Regional Adaptation Specialist",
+   "url": "https://careers.un.org/jobSearchDescription/290409?language=en",
+   "employer": "United Nations, United Nations Environment Programme",
+   "location": "Panama City",
+   "deadline": "2026-12-24",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 76,
+   "rating": "COMPETITIVE",
+   "provisional": true,
+   "why": "Job 76/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: evaluation, thematic, stakeholder, field. Check: Short or unpaid terms (intern); Panama City: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "united-nations-united-nations-environment-programme_regional-adaptatio-27206154",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 2 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Panama City: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 95,
+    "experience": 75,
+    "career": 100,
+    "security": 35
+   },
+   "strengths": [
+    "Matches your monitoring, evaluation and research work",
+    "Skills named: evaluation, thematic, stakeholder, field"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Panama City: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "1f1e47034f3e",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "Research Associate in Alignment, Safety and Adaptation of Large Language Models for Multilingual Mental Health",
+   "url": "https://www.jobs.ac.uk/job/DTW989/research-associate-in-alignment-safety-and-adaptation-of-large-language-models-for-multilingual-mental-health",
+   "employer": "Imperial College London",
+   "location": "London",
+   "deadline": "2026-12-24",
+   "snippet": "Salary: £50,733 to £59,484 per annum",
+   "source": "jobs_ac_uk_jobs",
+   "score": 63,
+   "rating": "COMPETITIVE",
+   "provisional": true,
+   "why": "Job 63/100. Strengths: Matches your monitoring, evaluation and research work; Pay about Rs 555,184 a month. Check: London: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "imperial-college-london_research-associate-in-alignment-safety-and-ada-0e47f3d1",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "London: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "PASS",
+     "note": "Pays about Rs 555,184 a month"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 85,
+    "career": 47,
+    "security": 85
+   },
+   "strengths": [
+    "Matches your monitoring, evaluation and research work",
+    "Pay about Rs 555,184 a month"
+   ],
+   "gaps": [
+    "London: silence is not permission; check visa sponsorship"
+   ],
+   "id": "512db6a7f25e",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "TELECOMMUNICATIONS ASSISTANT, G5",
+   "url": "https://careers.un.org/jobSearchDescription/290707?language=en",
+   "employer": "United Nations, United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
+   "location": "Goma",
+   "deadline": "2026-12-24",
+   "snippet": "G-5 · Telecommunications Technology",
+   "source": "un_careers",
+   "score": 42,
+   "rating": "LOW",
+   "provisional": true,
+   "why": "Job 42/100. Strengths: Matches your conservation data, gis and ai work; Skills named: field, monitoring. Check: Short or unpaid terms (intern, temporary); Contract length not stated; Goma: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-united-nations-organization-stabilization-mission-in-th-98f77b53",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 5 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Goma: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 59,
+    "experience": 55,
+    "career": 47,
+    "security": 5
+   },
+   "strengths": [
+    "Matches your conservation data, gis and ai work",
+    "Skills named: field, monitoring"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern, temporary)",
+    "Contract length not stated",
+    "Goma: silence is not permission; check visa sponsorship"
+   ],
+   "id": "093c68f88e9d",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "Evaluation Consultant for the Terminal Evaluation of the UNEP project Seed Capital Assistance Facility II",
+   "url": "https://careers.un.org/jobSearchDescription/289428?language=en",
+   "employer": "United Nations, United Nations Environment Programme",
+   "location": "Nairobi",
+   "deadline": "2026-12-25",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 78,
+   "rating": "COMPETITIVE",
+   "provisional": true,
+   "why": "Job 78/100. Strengths: Employer on your list: UNEP; Matches your monitoring, evaluation and research work; Skills named: evaluation, survey, qualitative, interview. Check: Short or unpaid terms (intern); Contract length not stated; Nairobi: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-united-nations-environment-programme_evaluation-consult-3a072f2a",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Nairobi: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 100,
+    "experience": 85,
+    "career": 100,
+    "security": 25
+   },
+   "strengths": [
+    "Employer on your list: UNEP",
+    "Matches your monitoring, evaluation and research work",
+    "Skills named: evaluation, survey, qualitative, interview"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Nairobi: silence is not permission; check visa sponsorship"
+   ],
+   "id": "8203611d4b11",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "AI & Data Engineer | Early Career Program",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840339",
+   "employer": "Ericsson AB",
+   "location": "Stockholm, Sweden",
+   "deadline": "2026-12-25",
+   "snippet": "Company description: Ericsson AB Job description: About this opportunity Ericsson’s Early Career Program is an 18-month journey for you who are recently graduated or have up to five years of relevant experience. Through three rotations, including one international and market",
+   "source": "platsbanken",
+   "score": 44,
+   "rating": "LOW",
+   "provisional": true,
+   "why": "Job 44/100. Strengths: Matches your conservation data, gis and ai work; Skills named: field. Check: Short or unpaid terms (intern, internship); Contract length not stated; Stockholm, Sweden: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "ericsson-ab_ai-data-engineer-early-career-program",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Stockholm, Sweden: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 47,
+    "experience": 55,
+    "career": 71,
+    "security": 5
+   },
+   "strengths": [
+    "Matches your conservation data, gis and ai work",
+    "Skills named: field"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern, internship)",
+    "Contract length not stated",
+    "Stockholm, Sweden: silence is not permission; check visa sponsorship"
+   ],
+   "id": "6eee522e5679",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "Press Officer, P3",
+   "url": "https://careers.un.org/jobSearchDescription/288967?language=en",
+   "employer": "United Nations, Department of Global Communications",
+   "location": "New York",
+   "deadline": "2026-12-25",
+   "snippet": "P-3 · Public Information",
+   "source": "un_careers",
+   "score": 37,
+   "rating": "LOW",
+   "provisional": true,
+   "why": "Job 37/100. Strengths: Matches your climate, environment and policy work. Check: Short or unpaid terms (intern, temporary); Contract length not stated; New York: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-department-of-global-communications_press-officer-p3",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 5 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "New York: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 50,
+    "career": 59,
+    "security": 5
+   },
+   "strengths": [
+    "Matches your climate, environment and policy work"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern, temporary)",
+    "Contract length not stated",
+    "New York: silence is not permission; check visa sponsorship"
+   ],
+   "id": "710ec41e8665",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  },
+  {
+   "title": "Researcher",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31849760",
+   "employer": "Högskolan i Halmstad",
+   "location": "Halmstad, Sweden",
+   "deadline": "2026-12-27",
+   "snippet": "Halmstad University Halmstad University adds value, drives innovation, and prepares people and society for the future. Halmstad University Work at a University where different perspectives meet! Since the beginning in 1983, innovation and collaboration with society have character",
+   "source": "platsbanken",
+   "score": 72,
+   "rating": "COMPETITIVE",
+   "provisional": true,
+   "why": "Job 72/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: stakeholder, field, monitoring. Check: Short or unpaid terms (intern, temporary); Halmstad, Sweden: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "h-gskolan-i-halmstad_researcher",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Halmstad, Sweden: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 71,
+    "experience": 85,
+    "career": 95,
+    "security": 35
+   },
+   "strengths": [
+    "Matches your monitoring, evaluation and research work",
+    "Skills named: stakeholder, field, monitoring"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern, temporary)",
+    "Halmstad, Sweden: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "a67d97be97c4",
+   "first_seen": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "archived_on": "2026-12-28",
+   "archive_reason": "deadline passed"
+  }
+ ],
+ "updated_at": "2026-12-28"
 }

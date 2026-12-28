@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-23T07:04:49+00:00",
+ "generated_at": "2026-12-28T12:52:08+00:00",
  "health": {
   "platsbanken": {
    "status": "ok",
-   "items": 571,
-   "raw_items": 571,
+   "items": 564,
+   "raw_items": 564,
    "requests": 6,
    "errors": [],
    "consecutive_failures": 0
@@ -19,8 +19,8 @@
   },
   "tu_delft": {
    "status": "ok",
-   "items": 80,
-   "raw_items": 80,
+   "items": 82,
+   "raw_items": 82,
    "requests": 1,
    "errors": [],
    "consecutive_failures": 0
@@ -35,8 +35,8 @@
   },
   "jobs_ac_uk": {
    "status": "ok",
-   "items": 95,
-   "raw_items": 95,
+   "items": 96,
+   "raw_items": 96,
    "requests": 4,
    "errors": [],
    "consecutive_failures": 0
@@ -51,32 +51,32 @@
   },
   "un_careers": {
    "status": "ok",
-   "items": 488,
-   "raw_items": 488,
+   "items": 443,
+   "raw_items": 443,
    "requests": 5,
    "errors": [],
    "consecutive_failures": 0
   },
   "unesco": {
    "status": "ok",
-   "items": 28,
-   "raw_items": 28,
+   "items": 29,
+   "raw_items": 29,
    "requests": 2,
    "errors": [],
    "consecutive_failures": 0
   },
   "unicef": {
    "status": "ok",
-   "items": 22,
-   "raw_items": 22,
+   "items": 20,
+   "raw_items": 20,
    "requests": 1,
    "errors": [],
    "consecutive_failures": 0
   },
   "cimmyt": {
    "status": "ok",
-   "items": 50,
-   "raw_items": 50,
+   "items": 53,
+   "raw_items": 53,
    "requests": 1,
    "errors": [],
    "consecutive_failures": 0
@@ -91,8 +91,8 @@
   },
   "nature_careers": {
    "status": "ok",
-   "items": 53,
-   "raw_items": 53,
+   "items": 52,
+   "raw_items": 52,
    "requests": 3,
    "errors": [],
    "consecutive_failures": 0
@@ -109,487 +109,27 @@
   }
  },
  "new_this_run": [
-  "1e5c5ed24349"
+  "17f17e7c11f8",
+  "314aedc3928e",
+  "e7590a216967",
+  "447a2b1bcfd6",
+  "97d07a5c9525",
+  "e28b86d60c43",
+  "ace8daef368b",
+  "c18230795f91",
+  "cce6028f7fbd",
+  "06d2d050d960",
+  "329ea323fd9b",
+  "bd32e3311910",
+  "5d5491d07c8e",
+  "2f5f308782d1",
+  "5934d9c49645",
+  "98b519f48c74",
+  "6f401919ec12",
+  "8f500b2c46cd"
  ],
- "archived_this_run": 0,
+ "archived_this_run": 9,
  "items": [
-  {
-   "title": "Communications Assistant, G6",
-   "url": "https://careers.un.org/jobSearchDescription/287465?language=en",
-   "employer": "United Nations, Department of Global Communications",
-   "location": "New York",
-   "deadline": "2026-12-23",
-   "snippet": "G-6 · Public Information",
-   "source": "un_careers",
-   "score": 56,
-   "rating": "STRETCH",
-   "provisional": true,
-   "why": "Job 56/100. Strengths: Matches your communication and media work; Skills named: data analysis, stakeholder, monitoring. Check: Short or unpaid terms (intern, temporary); New York: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
-   "blockers": [],
-   "key": "united-nations-department-of-global-communications_communications-assistant-g6",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "New York: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 71,
-    "experience": 55,
-    "career": 83,
-    "security": 15
-   },
-   "strengths": [
-    "Matches your communication and media work",
-    "Skills named: data analysis, stakeholder, monitoring"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern, temporary)",
-    "New York: silence is not permission; check visa sponsorship",
-    "Pay not stated; ask before applying"
-   ],
-   "id": "6391da97f32c",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "title": "Senior User Research Consultant",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31768387",
-   "employer": "Accelerated Growth AB",
-   "location": "Malmö, Sweden",
-   "deadline": "2026-12-23",
-   "snippet": "About Accelerated Growth Accelerated Growth is a management consultancy based in Malmö and Stockholm, with additional delivery capability through AG LAB in Cluj and Bucharest, Romania. We are around 30 consultants helping large Swedish and international organisations move from s",
-   "source": "platsbanken",
-   "score": 48,
-   "rating": "STRETCH",
-   "provisional": true,
-   "why": "Job 48/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: qualitative. Check: Short or unpaid terms (intern); Contract length not stated; Asks for 6 years, above your 4: a stretch.",
-   "blockers": [],
-   "key": "accelerated-growth-ab_senior-user-research-consultant",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "experience",
-     "verdict": "FLAG",
-     "note": "Asks for 6 years, above your 4: a stretch"
-    },
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "Malmö, Sweden: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 47,
-    "experience": 50,
-    "career": 71,
-    "security": 25
-   },
-   "strengths": [
-    "Matches your monitoring, evaluation and research work",
-    "Skills named: qualitative"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern)",
-    "Contract length not stated",
-    "Asks for 6 years, above your 4: a stretch"
-   ],
-   "id": "cd1ebc3d99a8",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "title": "Regional Adaptation Specialist",
-   "url": "https://careers.un.org/jobSearchDescription/290409?language=en",
-   "employer": "United Nations, United Nations Environment Programme",
-   "location": "Panama City",
-   "deadline": "2026-12-24",
-   "snippet": "CON · Environmental Affairs",
-   "source": "un_careers",
-   "score": 76,
-   "rating": "COMPETITIVE",
-   "provisional": true,
-   "why": "Job 76/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: evaluation, thematic, stakeholder, field. Check: Short or unpaid terms (intern); Panama City: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
-   "blockers": [],
-   "key": "united-nations-united-nations-environment-programme_regional-adaptatio-27206154",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "experience",
-     "verdict": "PASS",
-     "note": "Asks for 2 years; you have about 4"
-    },
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "Panama City: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 95,
-    "experience": 75,
-    "career": 100,
-    "security": 35
-   },
-   "strengths": [
-    "Matches your monitoring, evaluation and research work",
-    "Skills named: evaluation, thematic, stakeholder, field"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern)",
-    "Panama City: silence is not permission; check visa sponsorship",
-    "Pay not stated; ask before applying"
-   ],
-   "id": "1f1e47034f3e",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "title": "Research Associate in Alignment, Safety and Adaptation of Large Language Models for Multilingual Mental Health",
-   "url": "https://www.jobs.ac.uk/job/DTW989/research-associate-in-alignment-safety-and-adaptation-of-large-language-models-for-multilingual-mental-health",
-   "employer": "Imperial College London",
-   "location": "London",
-   "deadline": "2026-12-24",
-   "snippet": "Salary: £50,733 to £59,484 per annum",
-   "source": "jobs_ac_uk_jobs",
-   "score": 63,
-   "rating": "COMPETITIVE",
-   "provisional": true,
-   "why": "Job 63/100. Strengths: Matches your monitoring, evaluation and research work; Pay about Rs 555,184 a month. Check: London: silence is not permission; check visa sponsorship.",
-   "blockers": [],
-   "key": "imperial-college-london_research-associate-in-alignment-safety-and-ada-0e47f3d1",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "London: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "PASS",
-     "note": "Pays about Rs 555,184 a month"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 35,
-    "experience": 85,
-    "career": 47,
-    "security": 85
-   },
-   "strengths": [
-    "Matches your monitoring, evaluation and research work",
-    "Pay about Rs 555,184 a month"
-   ],
-   "gaps": [
-    "London: silence is not permission; check visa sponsorship"
-   ],
-   "id": "512db6a7f25e",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "title": "TELECOMMUNICATIONS ASSISTANT, G5",
-   "url": "https://careers.un.org/jobSearchDescription/290707?language=en",
-   "employer": "United Nations, United Nations Organization Stabilization Mission in the Democratic Republic of Congo",
-   "location": "Goma",
-   "deadline": "2026-12-24",
-   "snippet": "G-5 · Telecommunications Technology",
-   "source": "un_careers",
-   "score": 42,
-   "rating": "LOW",
-   "provisional": true,
-   "why": "Job 42/100. Strengths: Matches your conservation data, gis and ai work; Skills named: field, monitoring. Check: Short or unpaid terms (intern, temporary); Contract length not stated; Goma: silence is not permission; check visa sponsorship.",
-   "blockers": [],
-   "key": "united-nations-united-nations-organization-stabilization-mission-in-th-98f77b53",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "experience",
-     "verdict": "PASS",
-     "note": "Asks for 5 years; you have about 4"
-    },
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "Goma: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 59,
-    "experience": 55,
-    "career": 47,
-    "security": 5
-   },
-   "strengths": [
-    "Matches your conservation data, gis and ai work",
-    "Skills named: field, monitoring"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern, temporary)",
-    "Contract length not stated",
-    "Goma: silence is not permission; check visa sponsorship"
-   ],
-   "id": "093c68f88e9d",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
-  },
-  {
-   "title": "Evaluation Consultant for the Terminal Evaluation of the UNEP project Seed Capital Assistance Facility II",
-   "url": "https://careers.un.org/jobSearchDescription/289428?language=en",
-   "employer": "United Nations, United Nations Environment Programme",
-   "location": "Nairobi",
-   "deadline": "2026-12-25",
-   "snippet": "CON · Environmental Affairs",
-   "source": "un_careers",
-   "score": 78,
-   "rating": "COMPETITIVE",
-   "provisional": true,
-   "why": "Job 78/100. Strengths: Employer on your list: UNEP; Matches your monitoring, evaluation and research work; Skills named: evaluation, survey, qualitative, interview. Check: Short or unpaid terms (intern); Contract length not stated; Nairobi: silence is not permission; check visa sponsorship.",
-   "blockers": [],
-   "key": "united-nations-united-nations-environment-programme_evaluation-consult-3a072f2a",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "Nairobi: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 100,
-    "experience": 85,
-    "career": 100,
-    "security": 25
-   },
-   "strengths": [
-    "Employer on your list: UNEP",
-    "Matches your monitoring, evaluation and research work",
-    "Skills named: evaluation, survey, qualitative, interview"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern)",
-    "Contract length not stated",
-    "Nairobi: silence is not permission; check visa sponsorship"
-   ],
-   "id": "8203611d4b11",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "title": "AI & Data Engineer | Early Career Program",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31840339",
-   "employer": "Ericsson AB",
-   "location": "Stockholm, Sweden",
-   "deadline": "2026-12-25",
-   "snippet": "Company description: Ericsson AB Job description: About this opportunity Ericsson’s Early Career Program is an 18-month journey for you who are recently graduated or have up to five years of relevant experience. Through three rotations, including one international and market",
-   "source": "platsbanken",
-   "score": 44,
-   "rating": "LOW",
-   "provisional": true,
-   "why": "Job 44/100. Strengths: Matches your conservation data, gis and ai work; Skills named: field. Check: Short or unpaid terms (intern, internship); Contract length not stated; Stockholm, Sweden: silence is not permission; check visa sponsorship.",
-   "blockers": [],
-   "key": "ericsson-ab_ai-data-engineer-early-career-program",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "Stockholm, Sweden: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 47,
-    "experience": 55,
-    "career": 71,
-    "security": 5
-   },
-   "strengths": [
-    "Matches your conservation data, gis and ai work",
-    "Skills named: field"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern, internship)",
-    "Contract length not stated",
-    "Stockholm, Sweden: silence is not permission; check visa sponsorship"
-   ],
-   "id": "6eee522e5679",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "title": "Press Officer, P3",
-   "url": "https://careers.un.org/jobSearchDescription/288967?language=en",
-   "employer": "United Nations, Department of Global Communications",
-   "location": "New York",
-   "deadline": "2026-12-25",
-   "snippet": "P-3 · Public Information",
-   "source": "un_careers",
-   "score": 37,
-   "rating": "LOW",
-   "provisional": true,
-   "why": "Job 37/100. Strengths: Matches your climate, environment and policy work. Check: Short or unpaid terms (intern, temporary); Contract length not stated; New York: silence is not permission; check visa sponsorship.",
-   "blockers": [],
-   "key": "united-nations-department-of-global-communications_press-officer-p3",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "experience",
-     "verdict": "PASS",
-     "note": "Asks for 5 years; you have about 4"
-    },
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "New York: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 35,
-    "experience": 50,
-    "career": 59,
-    "security": 5
-   },
-   "strengths": [
-    "Matches your climate, environment and policy work"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern, temporary)",
-    "Contract length not stated",
-    "New York: silence is not permission; check visa sponsorship"
-   ],
-   "id": "710ec41e8665",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
-  {
-   "title": "Researcher",
-   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31849760",
-   "employer": "Högskolan i Halmstad",
-   "location": "Halmstad, Sweden",
-   "deadline": "2026-12-27",
-   "snippet": "Halmstad University Halmstad University adds value, drives innovation, and prepares people and society for the future. Halmstad University Work at a University where different perspectives meet! Since the beginning in 1983, innovation and collaboration with society have character",
-   "source": "platsbanken",
-   "score": 72,
-   "rating": "COMPETITIVE",
-   "provisional": true,
-   "why": "Job 72/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: stakeholder, field, monitoring. Check: Short or unpaid terms (intern, temporary); Halmstad, Sweden: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
-   "blockers": [],
-   "key": "h-gskolan-i-halmstad_researcher",
-   "track": "job",
-   "gates": [
-    {
-     "gate": "work rights",
-     "verdict": "UNVERIFIED",
-     "note": "Halmstad, Sweden: silence is not permission; check visa sponsorship"
-    },
-    {
-     "gate": "pay",
-     "verdict": "UNVERIFIED",
-     "note": "Pay not stated; ask before applying"
-    },
-    {
-     "gate": "language",
-     "verdict": "PASS",
-     "note": "No language beyond English or Hindi required"
-    }
-   ],
-   "dims": {
-    "skills": 71,
-    "experience": 85,
-    "career": 95,
-    "security": 35
-   },
-   "strengths": [
-    "Matches your monitoring, evaluation and research work",
-    "Skills named: stakeholder, field, monitoring"
-   ],
-   "gaps": [
-    "Short or unpaid terms (intern, temporary)",
-    "Halmstad, Sweden: silence is not permission; check visa sponsorship",
-    "Pay not stated; ask before applying"
-   ],
-   "id": "a67d97be97c4",
-   "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
-  },
   {
    "title": "Terminal Evaluation Consultant GEF 10119 MSP",
    "url": "https://careers.un.org/jobSearchDescription/289643?language=en",
@@ -750,7 +290,7 @@
    ],
    "id": "790334bc35db",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Program management associate",
@@ -974,7 +514,7 @@
    ],
    "id": "90622ab05b28",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "HEAD OF RESIDENT COORDINATOR OFFICE, P4",
@@ -1030,7 +570,7 @@
    ],
    "id": "ba178dfe6298",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Strategic Communications and Resource Mobilization Consultant",
@@ -1086,7 +626,7 @@
    ],
    "id": "a0bcff3bed93",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PUBLIC INFORMATION OFFICER, P4",
@@ -1142,7 +682,7 @@
    ],
    "id": "00ac3a4280ff",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Director, Oligonucleotides R&D",
@@ -1197,7 +737,7 @@
    ],
    "id": "ea1cd97ee2be",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Consultant Climate Adaptation Finance Specialist",
@@ -1248,7 +788,7 @@
    ],
    "id": "05aa69f3b79f",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Project Associate / Researcher",
@@ -1304,7 +844,7 @@
    ],
    "id": "95ac5164b461",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-22"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Consultant for Malaysia Implementation",
@@ -1360,7 +900,7 @@
    ],
    "id": "4f897a477372",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Stakeholders Engagement and Environmental Projects Specialist - Level A",
@@ -1416,7 +956,7 @@
    ],
    "id": "5e31d654590e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Legal Environmental Consultant",
@@ -1472,7 +1012,7 @@
    ],
    "id": "3085d9fb26d4",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Assistant Principal year level 6-9",
@@ -1527,7 +1067,7 @@
    ],
    "id": "baaa7e1835eb",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "🔥PhD position in Fire Ecology available! 🪲Would you like to discover how insects and other biodiversity react to prescribed burning in oak forests? 🌳apply by 31th December 2026 🦋start in March in Česk",
@@ -1577,7 +1117,7 @@
    ],
    "id": "ec48841b5d68",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PUBLIC INFORMATION ASSISTANT, G4",
@@ -1633,7 +1173,7 @@
    ],
    "id": "19d9baa65862",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Technical Consultant for the Brazilian Emissions Trading System (SBCE): Sectoral Baseline Study for the Glass and Ceramics Sector",
@@ -1689,7 +1229,7 @@
    ],
    "id": "e9495b47bb16",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "GEF-9 SCCF Project Development Consultant – Bahamas",
@@ -1745,7 +1285,64 @@
    ],
    "id": "b0129eb031e6",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "UNEP Finance Initiative (UNEP FI) - GCF Readiness Sustainable Finance Specialist for Panama",
+   "url": "https://careers.un.org/jobSearchDescription/291048?language=en",
+   "employer": "United Nations, United Nations Environment Programme",
+   "location": "Geneva",
+   "deadline": "2027-01-01",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 57,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 57/100. Strengths: Employer on your list: UNEP; Matches your biodiversity, sustainability and esg work; Skills named: stakeholder. Check: Short or unpaid terms (intern); Contract length not stated; Geneva: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-united-nations-environment-programme_unep-finance-initi-a37fadf5",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 3 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Geneva: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 47,
+    "experience": 55,
+    "career": 100,
+    "security": 25
+   },
+   "strengths": [
+    "Employer on your list: UNEP",
+    "Matches your biodiversity, sustainability and esg work",
+    "Skills named: stakeholder"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Geneva: silence is not permission; check visa sponsorship"
+   ],
+   "id": "c18230795f91",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Video Editor",
@@ -1801,7 +1398,63 @@
    ],
    "id": "931498c891a9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Associate Communications Officer, P2",
+   "url": "https://careers.un.org/jobSearchDescription/290718?language=en",
+   "employer": "United Nations, Special Envoy on Myanmar Field",
+   "location": "Bangkok",
+   "deadline": "2027-01-01",
+   "snippet": "P-2 · Public Information",
+   "source": "un_careers",
+   "score": 49,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 49/100. Strengths: Matches your communication and media work; Skills named: field, monitoring. Check: Short or unpaid terms (intern, temporary); Contract length not stated; Bangkok: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-special-envoy-on-myanmar-field_associate-communications-98cc5fff",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 2 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Bangkok: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 59,
+    "experience": 55,
+    "career": 83,
+    "security": 0
+   },
+   "strengths": [
+    "Matches your communication and media work",
+    "Skills named: field, monitoring"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern, temporary)",
+    "Contract length not stated",
+    "Bangkok: silence is not permission; check visa sponsorship"
+   ],
+   "id": "e7590a216967",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Assistant or Junior Researcher in Economics",
@@ -1852,7 +1505,63 @@
    ],
    "id": "a6556f7dcc9c",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Local Consultant (Crimes that Affect the Environment)",
+   "url": "https://careers.un.org/jobSearchDescription/290858?language=en",
+   "employer": "United Nations, United Nations Office on Drugs and Crime",
+   "location": "Vientiane",
+   "deadline": "2027-01-02",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 71,
+   "rating": "COMPETITIVE",
+   "provisional": true,
+   "why": "Job 71/100. Strengths: Matches your wildlife trade and crime work; Skills named: thematic, stakeholder, field, monitoring. Check: Short or unpaid terms (intern); Contract length not stated; Vientiane: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-united-nations-office-on-drugs-and-crime_local-consulta-c54bb84c",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 2 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Vientiane: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 83,
+    "experience": 75,
+    "career": 100,
+    "security": 25
+   },
+   "strengths": [
+    "Matches your wildlife trade and crime work",
+    "Skills named: thematic, stakeholder, field, monitoring"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Vientiane: silence is not permission; check visa sponsorship"
+   ],
+   "id": "97d07a5c9525",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Individual Consultant for the Development and Delivery of a Regional Training Programme on Nuclear Disarmament for Journalists and Communicators in Latin America and the Caribbean",
@@ -1957,7 +1666,7 @@
    ],
    "id": "106226ebd037",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Scientist, LC-MS",
@@ -2008,7 +1717,7 @@
    ],
    "id": "efc67dbed84b",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Associate (Fixed Term)",
@@ -2057,7 +1766,7 @@
    ],
    "id": "3211e696b564",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Fellow",
@@ -2105,7 +1814,7 @@
    ],
    "id": "3b7ba6ef001e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Scientific Sales Specialist",
@@ -2155,7 +1864,7 @@
    ],
    "id": "f175b40dc519",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Candidate in Ecology - Cyclic Water-Level Management in the Oostvaardersplassen",
@@ -2208,7 +1917,7 @@
    ],
    "id": "55d47057f793",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "International Consultant: Social and Environmental Safeguards Expert",
@@ -2264,7 +1973,7 @@
    ],
    "id": "e659e188c9c9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Fellow in Applied Health Research",
@@ -2312,7 +2021,7 @@
    ],
    "id": "39846afdef64",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Fellow - Fixed term contract until October 2029",
@@ -2360,7 +2069,63 @@
    ],
    "id": "7dcf5fc0a13b",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Communications Consultant – Publication Marketing and Digital Outreach",
+   "url": "https://careers.un.org/jobSearchDescription/291033?language=en",
+   "employer": "United Nations, United Nations Conference on Trade and Development",
+   "location": "Geneva",
+   "deadline": "2027-01-04",
+   "snippet": "CON · Public Information",
+   "source": "un_careers",
+   "score": 49,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 49/100. Strengths: Matches your communication and media work; Skills named: interview, stakeholder, field. Check: Short or unpaid terms (intern); Contract length not stated; Asks for 7 years, above your 4: a stretch.",
+   "blockers": [],
+   "key": "united-nations-united-nations-conference-on-trade-and-development_comm-f42c14c5",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "FLAG",
+     "note": "Asks for 7 years, above your 4: a stretch"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Geneva: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 71,
+    "experience": 30,
+    "career": 71,
+    "security": 25
+   },
+   "strengths": [
+    "Matches your communication and media work",
+    "Skills named: interview, stakeholder, field"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Asks for 7 years, above your 4: a stretch"
+   ],
+   "id": "447a2b1bcfd6",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Project Manager",
@@ -2408,7 +2173,7 @@
    ],
    "id": "0b27ed09cbe5",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Transformation Programme Manager (CAR008A)",
@@ -2459,7 +2224,7 @@
    ],
    "id": "7392c788a293",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Mid-Career Researcher in Cultural Connections between West-Africa and the Caribbean",
@@ -2511,7 +2276,7 @@
    ],
    "id": "edff8b680ed9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Assistant in Economic Evaluation",
@@ -2561,7 +2326,63 @@
    ],
    "id": "da06fc5f7d91",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Concept Note Development Consultant",
+   "url": "https://careers.un.org/jobSearchDescription/290994?language=en",
+   "employer": "United Nations, United Nations Environment Programme",
+   "location": "Panama City",
+   "deadline": "2027-01-05",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 66,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 66/100. Strengths: Matches your monitoring, evaluation and research work; Skills named: baseline, stakeholder, field. Check: Short or unpaid terms (intern); Asks for 7 years, above your 4: a stretch; Panama City: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-united-nations-environment-programme_concept-note-devel-21fe9110",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "FLAG",
+     "note": "Asks for 7 years, above your 4: a stretch"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Panama City: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 71,
+    "experience": 50,
+    "career": 100,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your monitoring, evaluation and research work",
+    "Skills named: baseline, stakeholder, field"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Asks for 7 years, above your 4: a stretch",
+    "Panama City: silence is not permission; check visa sponsorship"
+   ],
+   "id": "ace8daef368b",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Associate/Fellow in 4D Printing of Shape Change Structures for Drug Delivery (Fixed term)",
@@ -2610,7 +2431,7 @@
    ],
    "id": "8418824dfe78",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Sustainable Development Officer, Sectoral Policy Specialist, Energy, P4",
@@ -2666,7 +2487,7 @@
    ],
    "id": "21ddec95f84e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "TV/VIDEO ASSISTANT, G6",
@@ -2722,7 +2543,7 @@
    ],
    "id": "c1f4a14034c9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Social Media Specialist",
@@ -2773,7 +2594,7 @@
    ],
    "id": "63344320fbc9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Junior Consultant - Communication",
@@ -2874,7 +2695,7 @@
    ],
    "id": "ee3d39abeaa6",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: CENTA 2027-B07 Biodiversity Digital Twin: Leveraging Environmental DNA and Artificial Intelligence for Monitoring Biodiversity Loss",
@@ -2930,7 +2751,7 @@
    ],
    "id": "46b5b42a3814",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: CENTA 2027-B03 Managing Contrasting Landscapes for Soil Carbon Sequestration, Soil Biodiversity and Tree Health",
@@ -2986,7 +2807,7 @@
    ],
    "id": "6f61e1f61acd",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Associate: Making an Impact",
@@ -3035,7 +2856,7 @@
    ],
    "id": "07298810d6f6",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Associate: Biomedical and Clinical Systems Engineer",
@@ -3084,7 +2905,7 @@
    ],
    "id": "831736e53b51",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Project Officer (Natural Sciences)",
@@ -3134,7 +2955,7 @@
    ],
    "id": "8aa2d79431e6",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior/Lead Quantitative Risk Analyst, Wholesale Model Validation - IRB",
@@ -3190,7 +3011,7 @@
    ],
    "id": "1c8bbbb4f5a0",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "ASSOCIATE PUBLIC INFORMATION OFFICER, P2",
@@ -3246,7 +3067,7 @@
    ],
    "id": "7a11478aec9c",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Student Assistant",
@@ -3296,7 +3117,7 @@
    ],
    "id": "5ca7de2b7153",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: Automated AI-based Monitoring of Interaction Networks for Biodiversity Conservation",
@@ -3347,7 +3168,7 @@
    ],
    "id": "59d5d3bf2aef",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: Can we Trust AI to Help Save Biodiversity?",
@@ -3398,7 +3219,7 @@
    ],
    "id": "cf5fb6fcec61",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship - Sentinels of the Sea: What can Marine Mammals tell us about Biodiversity Change in UK Waters?",
@@ -3449,7 +3270,7 @@
    ],
    "id": "3766320a4939",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: When does ecosystem engineering create ecological opportunity? How landscape context shapes biodiversity and ecological networks following beaver restoration",
@@ -3500,7 +3321,7 @@
    ],
    "id": "ef39247d9bbb",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: How do Invasive Non-native Species Transform Ecological Connectivity Across Landscapes and Ecosystems, and What are the Consequences for Biodiversity, Ecosystems, and Ecosystem Services?",
@@ -3551,7 +3372,7 @@
    ],
    "id": "f9daae40e8a9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: Autonomous Satellite-linked Acoustic Monitoring of Biodiversity and Threats in the Celtic Sea",
@@ -3602,7 +3423,7 @@
    ],
    "id": "bfaa451ce21d",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD in Bird migration over sea",
@@ -3653,7 +3474,7 @@
    ],
    "id": "525809ed9b3e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship - From Catchment to Coast: eDNA Surveillance of Eukaryotic Parasites in Aquatic Environments",
@@ -3704,7 +3525,63 @@
    ],
    "id": "64d34007c694",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Consultant - Implementation of CITES in Guinea",
+   "url": "https://careers.un.org/jobSearchDescription/289039?language=en",
+   "employer": "United Nations, United Nations Environment Programme",
+   "location": "Geneva",
+   "deadline": "2027-01-07",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 64,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 64/100. Strengths: Matches your wildlife trade and crime work; Skills named: stakeholder, field, monitoring. Check: Short or unpaid terms (intern); Contract length not stated; Asks for 7 years, above your 4: a stretch.",
+   "blockers": [],
+   "key": "united-nations-united-nations-environment-programme_consultant-impleme-774cd100",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "FLAG",
+     "note": "Asks for 7 years, above your 4: a stretch"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Geneva: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 71,
+    "experience": 60,
+    "career": 100,
+    "security": 25
+   },
+   "strengths": [
+    "Matches your wildlife trade and crime work",
+    "Skills named: stakeholder, field, monitoring"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Asks for 7 years, above your 4: a stretch"
+   ],
+   "id": "314aedc3928e",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Assistant - SAFER AI",
@@ -3753,7 +3630,62 @@
    ],
    "id": "b11d8288735a",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "ASSOCIATE PROJECT OFFICER (Education)",
+   "url": "https://careers.unesco.org/job/Paris-ASSOCIATE-PROJECT-OFFICER-%28Education%29/1380934857/",
+   "employer": "UNESCO",
+   "location": "Paris, France",
+   "deadline": "2027-01-07",
+   "snippet": "Professional · P-2",
+   "source": "unesco",
+   "score": 49,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 49/100. Strengths: Matches your wildlife and protected areas work. Check: Contract length not stated; Paris, France: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unesco_associate-project-officer-education",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 2 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Paris, France: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 80,
+    "career": 35,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your wildlife and protected areas work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "Paris, France: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "06d2d050d960",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Evaluation Consultant for the Terminal Evaluation of the UNEP/GEF project Support the shift towards low-carbon electric mobility in Ecuador",
@@ -3805,7 +3737,7 @@
    ],
    "id": "20b4961dc137",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Researcher in Solid State Batteries",
@@ -3861,7 +3793,7 @@
    ],
    "id": "3352fff17591",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Digital Solutions Design Consultant",
@@ -3917,7 +3849,7 @@
    ],
    "id": "1271740c2cfc",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Development and Service Manager",
@@ -3965,7 +3897,7 @@
    ],
    "id": "a666f03e1e25",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Evaluation and Sector Impact Lead (CALT)",
@@ -4015,7 +3947,57 @@
    ],
    "id": "9bc030b651b0",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Flow battery expert - Research Scientist",
+   "url": "https://arbetsformedlingen.se/platsbanken/annonser/31855321",
+   "employer": "Rivus AB",
+   "location": "Göteborg, Sweden",
+   "deadline": "2027-01-10",
+   "snippet": "Join us on our mission to develop the world’s most sustainable battery chemistry. We’re a growing startup developing organic electrolytes for flow batteries, and we’re looking for a Flow Battery Expert to help us shape the future of our battery technology. This is a key role for",
+   "source": "platsbanken",
+   "score": 69,
+   "rating": "COMPETITIVE",
+   "provisional": true,
+   "why": "Job 69/100. Strengths: Matches your biodiversity, sustainability and esg work; Skills named: python, data analysis, field. Check: Göteborg, Sweden: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "rivus-ab_flow-battery-expert-research-scientist",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Göteborg, Sweden: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 71,
+    "experience": 55,
+    "career": 95,
+    "security": 55
+   },
+   "strengths": [
+    "Matches your biodiversity, sustainability and esg work",
+    "Skills named: python, data analysis, field"
+   ],
+   "gaps": [
+    "Göteborg, Sweden: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "17f17e7c11f8",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Research Associate in Structural Materials",
@@ -4070,7 +4052,7 @@
    ],
    "id": "312898ca654b",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Assistant - Plant-Based Menu Schools",
@@ -4119,7 +4101,7 @@
    ],
    "id": "e5b679041d19",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Scientist for a Life Science Company in Uppsala",
@@ -4170,7 +4152,7 @@
    ],
    "id": "4bd8241b8f70",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "SUSTAINABLE DEVELOPMENT OFFICER (PARTNERSHIPS), P3",
@@ -4226,7 +4208,7 @@
    ],
    "id": "282540467c4e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Climate and Housing Specialist",
@@ -4282,7 +4264,7 @@
    ],
    "id": "3d8d76dba080",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Open Science Specialist",
@@ -4333,7 +4315,7 @@
    ],
    "id": "31c68c5edc28",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "REF Impact Associate",
@@ -4381,7 +4363,7 @@
    ],
    "id": "90932fc4c9c0",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Engagement Programmes Manager",
@@ -4429,7 +4411,63 @@
    ],
    "id": "a973d6e13007",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Secretariat Support Consultant",
+   "url": "https://careers.un.org/jobSearchDescription/289712?language=en",
+   "employer": "United Nations, United Nations Environment Programme",
+   "location": "Nairobi",
+   "deadline": "2027-01-12",
+   "snippet": "CON · Environmental Affairs",
+   "source": "un_careers",
+   "score": 58,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 58/100. Strengths: Matches your biodiversity, sustainability and esg work; Skills named: stakeholder, field. Check: Short or unpaid terms (intern); Contract length not stated; Nairobi: silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "united-nations-united-nations-environment-programme_secretariat-suppor-13a2724d",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "PASS",
+     "note": "Asks for 2 years; you have about 4"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Nairobi: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 59,
+    "experience": 55,
+    "career": 95,
+    "security": 25
+   },
+   "strengths": [
+    "Matches your biodiversity, sustainability and esg work",
+    "Skills named: stakeholder, field"
+   ],
+   "gaps": [
+    "Short or unpaid terms (intern)",
+    "Contract length not stated",
+    "Nairobi: silence is not permission; check visa sponsorship"
+   ],
+   "id": "e28b86d60c43",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Researcher Biobased Construction",
@@ -4480,7 +4518,7 @@
    ],
    "id": "1e5c5ed24349",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Fellow in Mathematical Modelling",
@@ -4577,7 +4615,7 @@
    ],
    "id": "dc4b1e103c98",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PUBLIC INFORMATION OFFICER, P3",
@@ -4633,7 +4671,7 @@
    ],
    "id": "7c7bb89029e2",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Assistant",
@@ -4682,7 +4720,7 @@
    ],
    "id": "8bb50e43d5dc",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Nuffield / Swiss National Science Foundation Research Officer in AI and Computational Social Science",
@@ -4731,7 +4769,7 @@
    ],
    "id": "6e0b84493cbb",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD position Climate neutral mobility",
@@ -4776,7 +4814,7 @@
    ],
    "id": "265388e61dbf",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Fellow in Applied Economics and Policy Evaluation",
@@ -4826,7 +4864,7 @@
    ],
    "id": "1dfb1e468e49",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Swedish House of Finance is looking for a Data Scientist / Developer",
@@ -4877,7 +4915,7 @@
    ],
    "id": "5f2261f9173e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Examinations Coordinator to the Stockholm School of Economics",
@@ -4928,7 +4966,7 @@
    ],
    "id": "cb3331b76b7b",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Digital Examination Operations Coordinator",
@@ -4979,7 +5017,7 @@
    ],
    "id": "58b06e28738e",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Assistant / Associate in Geospatial Foundation Modelling",
@@ -5028,7 +5066,62 @@
    ],
    "id": "e736af0199d1",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Senior National Project Officer",
+   "url": "https://careers.unesco.org/job/New-Delhi-Senior-National-Project-Officer/1380930357/",
+   "employer": "UNESCO",
+   "location": "New Delhi, India",
+   "deadline": "2027-01-17",
+   "snippet": "National Professional Officer · NO-C",
+   "source": "unesco",
+   "score": 49,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 49/100. Strengths: Matches your wildlife and protected areas work. Check: Contract length not stated; Senior title; years asked not stated; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unesco_senior-national-project-officer",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "FLAG",
+     "note": "Senior title; years asked not stated"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "PASS",
+     "note": "In India"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 80,
+    "career": 35,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your wildlife and protected areas work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "Senior title; years asked not stated",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "cce6028f7fbd",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Exchange Coordinator to the Stockholm School of Economics",
@@ -5079,7 +5172,7 @@
    ],
    "id": "7a90dec25d47",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Culture and Development Support Officer",
@@ -5131,7 +5224,7 @@
    ],
    "id": "c40170d1a03f",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Social Sciences Impact Funding Manager",
@@ -5179,7 +5272,7 @@
    ],
    "id": "562be76f6332",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "TELECOMMUNICATIONS OFFICER, P4",
@@ -5285,7 +5378,7 @@
    ],
    "id": "6217cd3a5a66",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PARTNERSHIPS OFFICER, P4",
@@ -5341,7 +5434,7 @@
    ],
    "id": "67bc485b9202",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Consultant - Renewables Environmental Research Initiative (RERI) - Phase 2",
@@ -5392,7 +5485,7 @@
    ],
    "id": "d980775eef45",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "EXTERNAL RELATIONS OFFICER, P3",
@@ -5448,7 +5541,7 @@
    ],
    "id": "804f8ed9fdeb",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "EXTERNAL RELATIONS OFFICER (Resource mobilization) (2 Positions), P3",
@@ -5504,7 +5597,7 @@
    ],
    "id": "306d89abc0e9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Join us as our next SiC R&D Scientist",
@@ -5555,7 +5648,7 @@
    ],
    "id": "65285c520ae2",
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD position in low-power edge AI for wildlife monitoring",
@@ -5600,7 +5693,7 @@
    ],
    "id": "7b676b9a08d8",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD position in ecology: The making and breaking of plant invasions",
@@ -5646,7 +5739,7 @@
    ],
    "id": "3708d46588e0",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD Studentship: Integrating Migration Dynamics into Biodiversity Forecasts",
@@ -5697,7 +5790,7 @@
    ],
    "id": "59d993b28608",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Research Scientist for Power Electronics",
@@ -5747,7 +5840,7 @@
    ],
    "id": "ab77abcbc2bc",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Marketing Associate Student to Amazon",
@@ -5798,7 +5891,7 @@
    ],
    "id": "5ef5f82e5f37",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "R&D Specialist - Dielectrics and Insulation",
@@ -5849,7 +5942,7 @@
    ],
    "id": "b704ac72f2e2",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Senior Scientist, Oligonucleotide Therapeutics",
@@ -5905,7 +5998,7 @@
    ],
    "id": "c5f423ab5990",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "IRS26359 - Associate Program Director: Systems Development and Scaling",
@@ -5961,7 +6054,7 @@
    ],
    "id": "a5e8c0f43876",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "M26389 Donor Data and Analytics Specialist (Locally Recruited)",
@@ -6017,7 +6110,7 @@
    ],
    "id": "c70a3dc1b46b",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Individual consultancy services long term agreement lta for engagement of senior individual consultants in emergency preparedness and response in brazil monitoring and evaluation brazil",
@@ -6073,7 +6166,7 @@
    ],
    "id": "d81350082fd9",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Impact evaluation specialist p 4 ft evaluation office outposted to nairobi kenya kenya",
@@ -6124,7 +6217,7 @@
    ],
    "id": "f0f33c14b344",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Evaluation specialist impact evaluation p 3 ta 364 days evaluation office nairobi kenya kenya",
@@ -6277,7 +6370,7 @@
    ],
    "id": "327f3fb90e1c",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Social behavior change specialist no 3 ta 364 days bhubaneshwar india apr only for indian nationals india",
@@ -6327,7 +6420,7 @@
    ],
    "id": "2926b249bbe6",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "📢 Fully funded 4-year PhD position on climate change, cork production, forest resilience and biodiversity in Mediterranean cork oak forests at CTFC (Catalonia, Spain). Please share! ctfc.cat/docs/26-1",
@@ -6377,7 +6470,7 @@
    ],
    "id": "48c417bd5a0d",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "DTU Tenure Track Researcher in Ecology and Conservation of Fishes",
@@ -6427,7 +6520,7 @@
    ],
    "id": "457008dd4ea1",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Lead or Senior Researcher - Proteostasis and Muscle-Brain Signaling during Aging",
@@ -6483,7 +6576,58 @@
    ],
    "id": "a3addeefe664",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Re advertisement social behavior change officer no 1 ft havana cuba lacr cuba",
+   "url": "https://jobs.unicef.org/jobs/re-advertisement-social-behavior-change-officer-no-1-ft-00137733-havana-cuba-lacr-cuba",
+   "employer": "UNICEF",
+   "location": "Cuba",
+   "deadline": null,
+   "snippet": "",
+   "source": "unicef",
+   "score": 56,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 56/100. Strengths: Matches your behaviour change and engagement work; Skills named: behavior change. Check: Contract length not stated; Cuba: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unicef_re-advertisement-social-behavior-change-officer-no-1-ft-havana--72783735",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Cuba: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 47,
+    "experience": 85,
+    "career": 47,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your behaviour change and engagement work",
+    "Skills named: behavior change"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "Cuba: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "329ea323fd9b",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Consultant survey expert gpd climate and environment coe bangkok thailand 13 months remote with travel thailand",
@@ -6533,7 +6677,62 @@
    ],
    "id": "9c9a860206bd",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Researcher / Senior Researcher in Fish Ecology",
+   "url": "https://www.nature.com/naturecareers/job/12867912/researcher-senior-researcher-in-fish-ecology/",
+   "employer": "Aarhus University (AU)",
+   "location": "Roskilde (By), Region Sjælland (DK)",
+   "deadline": null,
+   "snippet": "Bring your fish research into a whole-ecosystem setting",
+   "source": "nature_careers",
+   "score": 53,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 53/100. Strengths: Matches your monitoring, evaluation and research work. Check: Contract length not stated; Senior title; years asked not stated; Roskilde (By), Region Sjælland (DK): silence is not permission; check visa sponsorship.",
+   "blockers": [],
+   "key": "aarhus-university-au_researcher-senior-researcher-in-fish-ecology",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "experience",
+     "verdict": "FLAG",
+     "note": "Senior title; years asked not stated"
+    },
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Roskilde (By), Region Sjælland (DK): silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 85,
+    "career": 47,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your monitoring, evaluation and research work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "Senior title; years asked not stated",
+    "Roskilde (By), Region Sjælland (DK): silence is not permission; check visa sponsorship"
+   ],
+   "id": "8f500b2c46cd",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Re advertisement climate environment and drr specialist no 3 fixed term 1 year addis ababa ethiopia esar ethiopia",
@@ -6583,7 +6782,7 @@
    ],
    "id": "e09534027884",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Social behavior change officer no 2 temporary position 364 days kigali rwanda esar rwanda",
@@ -6683,7 +6882,7 @@
    ],
    "id": "4e914035b12a",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD-Position in integrative taxonomy of caddisflies Department of Ecosystem Management, Climate and Biodiversity Institute of Hydrobiology and Aquatic Ecosystem Management",
@@ -6733,7 +6932,7 @@
    ],
    "id": "2c63e8ea4e28",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "👉🏾 PhD position (4 years, 100%) Study how land management shapes biodiversity and ecosystem functions on farmland and restoration sites across Switzerland, with research questions you propose. 🔗 estel",
@@ -6783,7 +6982,7 @@
    ],
    "id": "8283a0b4eeaa",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "PhD POSITION in AMPHIBIAN CONSERVATION",
@@ -6833,7 +7032,109 @@
    ],
    "id": "1ffcb1b01dbc",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Job ID: 6568 Extract: 4-year PhD position in invasion biology and macroecology at the University of Vienna. Focus on biodiversity change patterns, statistical modelling, and programming in R. Teaching",
+   "url": "https://bsky.app/profile/tenuretracker.bsky.social/post/3n5lwvle2cp22",
+   "employer": "Bluesky post by tenuretracker.bsky.social",
+   "location": "",
+   "deadline": null,
+   "snippet": "Job ID: 6568 Extract: 4-year PhD position in invasion biology and macroecology at the University of Vienna. Focus on biodiversity change patterns, statistical modelling, and programming in R. Teaching obligations included.",
+   "links": [],
+   "source": "bluesky",
+   "score": 50,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "PhD 50/100. Strengths: Topic: biodiversity. Check: International fees and stipend not confirmed in the post; Deadline not found; check the post.",
+   "blockers": [],
+   "key": "bluesky-post-by-tenuretracker-bsky-social_job-id-6568-extract-4-year-p-4f1349f8",
+   "track": "phd",
+   "gates": [
+    {
+     "gate": "funding",
+     "verdict": "UNVERIFIED",
+     "note": "International fees and stipend not confirmed in the post"
+    },
+    {
+     "gate": "timing",
+     "verdict": "UNVERIFIED",
+     "note": "Deadline not found; check the post"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "research": 58,
+    "supervisor": 40,
+    "funding": 35,
+    "eligibility": 65,
+    "career": 52
+   },
+   "strengths": [
+    "Topic: biodiversity"
+   ],
+   "gaps": [
+    "International fees and stipend not confirmed in the post",
+    "Deadline not found; check the post"
+   ],
+   "id": "98b519f48c74",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Extract: PhD position in biodiversity research within EU-funded project ProEcoRice. Fieldwork in Italy, Taiwan, India comparing intercropped vs. traditional rice fields. Focus on soil, plants, pollina",
+   "url": "https://bsky.app/profile/tenuretracker.bsky.social/post/3n5lp4zqqw62u",
+   "employer": "Bluesky post by tenuretracker.bsky.social",
+   "location": "",
+   "deadline": null,
+   "snippet": "Extract: PhD position in biodiversity research within EU-funded project ProEcoRice. Fieldwork in Italy, Taiwan, India comparing intercropped vs. traditional rice fields. Focus on soil, plants, pollinators, birds, and microbiome analysis.",
+   "links": [],
+   "source": "bluesky",
+   "score": 50,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "PhD 50/100. Strengths: Topic: biodiversity. Check: International fees and stipend not confirmed in the post; Deadline not found; check the post.",
+   "blockers": [],
+   "key": "bluesky-post-by-tenuretracker-bsky-social_extract-phd-position-in-biod-d1e084c3",
+   "track": "phd",
+   "gates": [
+    {
+     "gate": "funding",
+     "verdict": "UNVERIFIED",
+     "note": "International fees and stipend not confirmed in the post"
+    },
+    {
+     "gate": "timing",
+     "verdict": "UNVERIFIED",
+     "note": "Deadline not found; check the post"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "research": 58,
+    "supervisor": 40,
+    "funding": 35,
+    "eligibility": 65,
+    "career": 52
+   },
+   "strengths": [
+    "Topic: biodiversity"
+   ],
+   "gaps": [
+    "International fees and stipend not confirmed in the post",
+    "Deadline not found; check the post"
+   ],
+   "id": "6f401919ec12",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Readvertised national only consultant climate resilience for children china country office climate section beijing 12 4 months office based with trip china",
@@ -6883,7 +7184,7 @@
    ],
    "id": "225172316649",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Re advertisement programme officer climate change and disaster risk reduction no 2 ft ha noi viet nam apr for vietnamese nationals candidates who have already applied do not need to re",
@@ -6933,7 +7234,7 @@
    ],
    "id": "14a990dd4409",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Programme officer climate resilient engineering no 2 ta 364 days vientiane lao apr open to lao nationals lao people s democratic republic lao people s democratic republic",
@@ -6983,7 +7284,7 @@
    ],
    "id": "005f48d7fc5a",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Individual consultant water supply engineering consultant climate disaster resilient recovery 3 months kathmandu nepal only for nepalese nationals nepal",
@@ -7033,7 +7334,7 @@
    ],
    "id": "e6e5d6ad1ce4",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
   },
   {
    "title": "CLOSING SOON: PhD position (Jyväskylä, Finland) Modelling how urbanisation and forest management affect wildlife communities and zoonotic disease risk. with Yingying Wang, Eva Kallio at University of",
@@ -7133,7 +7434,57 @@
    ],
    "id": "f16f42724613",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Programme officer social and environmental safeguarding officer no 2 ft kyiv ukraine ecamena ukraine",
+   "url": "https://jobs.unicef.org/jobs/programme-officer-social-and-environmental-safeguarding-officer-no-2-ft-139415-kyiv-ukraine-ecamena-ukraine",
+   "employer": "UNICEF",
+   "location": "Ukraine",
+   "deadline": null,
+   "snippet": "",
+   "source": "unicef",
+   "score": 47,
+   "rating": "STRETCH",
+   "provisional": true,
+   "why": "Job 47/100. Strengths: Matches your climate, environment and policy work. Check: Contract length not stated; Ukraine: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unicef_programme-officer-social-and-environmental-safeguarding-officer-c0b94206",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Ukraine: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 60,
+    "career": 47,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your climate, environment and policy work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "Ukraine: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "5934d9c49645",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Communication officer no 2 ta 364 days maiduguri nigeria wcar nigeria",
@@ -7382,7 +7733,157 @@
    ],
    "id": "78ad9f1de3fb",
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Communication officer no 1 ta 364 days east jerusalem palestine mena state of palestine sop europe central asia middle east and north africa region",
+   "url": "https://jobs.unicef.org/jobs/communication-officer-no-1-ta-364-days-139826-east-jerusalem-palestine-mena-state-of-palestine-sop-europe-central-asia-middle-east-and-north-africa-region",
+   "employer": "UNICEF",
+   "location": "State of Palestine",
+   "deadline": null,
+   "snippet": "",
+   "source": "unicef",
+   "score": 42,
+   "rating": "LOW",
+   "provisional": true,
+   "why": "Job 42/100. Strengths: Matches your communication and media work. Check: Contract length not stated; State of Palestine: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unicef_communication-officer-no-1-ta-364-days-east-jerusalem-palestine-f1e0f3e1",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "State of Palestine: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 55,
+    "career": 35,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your communication and media work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "State of Palestine: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "bd32e3311910",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Advocacy and communications officer donor visibility no 2 ft tunis tunisia ecamena tunisia europe central asia middle east and north africa region",
+   "url": "https://jobs.unicef.org/jobs/advocacy-and-communications-officer-donor-visibility-no-2-ft-00139389-tunis-tunisia-ecamena-tunisia-europe-central-asia-middle-east-and-north-africa-region",
+   "employer": "UNICEF",
+   "location": "Tunisia",
+   "deadline": null,
+   "snippet": "",
+   "source": "unicef",
+   "score": 42,
+   "rating": "LOW",
+   "provisional": true,
+   "why": "Job 42/100. Strengths: Matches your communication and media work. Check: Contract length not stated; Tunisia: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unicef_advocacy-and-communications-officer-donor-visibility-no-2-ft-tu-9d23cc76",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "Tunisia: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 55,
+    "career": 35,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your communication and media work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "Tunisia: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "5d5491d07c8e",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
+  },
+  {
+   "title": "Communication specialist p 3 ft east jerusalem state of palestine ecamena state of palestine sop europe central asia middle east and north africa region",
+   "url": "https://jobs.unicef.org/jobs/communication-specialist-p-3-ft-128961-east-jerusalem-state-of-palestine-ecamena-state-of-palestine-sop-europe-central-asia-middle-east-and-north-africa-region",
+   "employer": "UNICEF",
+   "location": "State of Palestine",
+   "deadline": null,
+   "snippet": "",
+   "source": "unicef",
+   "score": 42,
+   "rating": "LOW",
+   "provisional": true,
+   "why": "Job 42/100. Strengths: Matches your communication and media work. Check: Contract length not stated; State of Palestine: silence is not permission; check visa sponsorship; Pay not stated; ask before applying.",
+   "blockers": [],
+   "key": "unicef_communication-specialist-p-3-ft-east-jerusalem-state-of-palesti-53ab9aae",
+   "track": "job",
+   "gates": [
+    {
+     "gate": "work rights",
+     "verdict": "UNVERIFIED",
+     "note": "State of Palestine: silence is not permission; check visa sponsorship"
+    },
+    {
+     "gate": "pay",
+     "verdict": "UNVERIFIED",
+     "note": "Pay not stated; ask before applying"
+    },
+    {
+     "gate": "language",
+     "verdict": "PASS",
+     "note": "No language beyond English or Hindi required"
+    }
+   ],
+   "dims": {
+    "skills": 35,
+    "experience": 55,
+    "career": 35,
+    "security": 45
+   },
+   "strengths": [
+    "Matches your communication and media work"
+   ],
+   "gaps": [
+    "Contract length not stated",
+    "State of Palestine: silence is not permission; check visa sponsorship",
+    "Pay not stated; ask before applying"
+   ],
+   "id": "2f5f308782d1",
+   "first_seen": "2026-12-28",
+   "last_seen": "2026-12-28"
   },
   {
    "title": "Consultant youth entrepreneurship nationals only remote with field visits 11 months new delhi india",

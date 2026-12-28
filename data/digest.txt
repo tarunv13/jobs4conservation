@@ -1,10 +1,78 @@
-Opportunity digest, 2026-12-23
+Opportunity digest, 2026-12-28
 
-1 new post(s) in your fields this week, closing soonest first. Duplicates, courses, volunteer posts and posts that break your deal-breakers are already out. Read each post in full before you apply.
+18 new post(s) in your fields this week, closing soonest first. Duplicates, courses, volunteer posts and posts that break your deal-breakers are already out. Read each post in full before you apply.
 
-[JOB] Researcher Biobased Construction
-  HZ University of Applied Sciences; Middelburg; deadline 2027-01-12
-  from academictransfer: https://www.academictransfer.com/en/jobs/366707/researcher-biobased-construction/
+[JOB] Associate Communications Officer, P2
+  United Nations, Special Envoy on Myanmar Field; Bangkok; deadline 2027-01-01
+  from un_careers: https://careers.un.org/jobSearchDescription/290718?language=en
 
-141 post(s) still open in the feed.
+[JOB] UNEP Finance Initiative (UNEP FI) - GCF Readiness Sustainable Finance Specialist for Panama
+  United Nations, United Nations Environment Programme; Geneva; deadline 2027-01-01
+  from un_careers: https://careers.un.org/jobSearchDescription/291048?language=en
+
+[JOB] Local Consultant (Crimes that Affect the Environment)
+  United Nations, United Nations Office on Drugs and Crime; Vientiane; deadline 2027-01-02
+  from un_careers: https://careers.un.org/jobSearchDescription/290858?language=en
+
+[JOB] Communications Consultant – Publication Marketing and Digital Outreach
+  United Nations, United Nations Conference on Trade and Development; Geneva; deadline 2027-01-04
+  from un_careers: https://careers.un.org/jobSearchDescription/291033?language=en
+
+[JOB] Concept Note Development Consultant
+  United Nations, United Nations Environment Programme; Panama City; deadline 2027-01-05
+  from un_careers: https://careers.un.org/jobSearchDescription/290994?language=en
+
+[JOB] Consultant - Implementation of CITES in Guinea
+  United Nations, United Nations Environment Programme; Geneva; deadline 2027-01-07
+  from un_careers: https://careers.un.org/jobSearchDescription/289039?language=en
+
+[JOB] ASSOCIATE PROJECT OFFICER (Education)
+  UNESCO; Paris, France; deadline 2027-01-07
+  from unesco: https://careers.unesco.org/job/Paris-ASSOCIATE-PROJECT-OFFICER-%28Education%29/1380934857/
+
+[JOB] Flow battery expert - Research Scientist
+  Rivus AB; Göteborg, Sweden; deadline 2027-01-10
+  from platsbanken: https://arbetsformedlingen.se/platsbanken/annonser/31855321
+
+[JOB] Secretariat Support Consultant
+  United Nations, United Nations Environment Programme; Nairobi; deadline 2027-01-12
+  from un_careers: https://careers.un.org/jobSearchDescription/289712?language=en
+
+[JOB] Senior National Project Officer
+  UNESCO; New Delhi, India; deadline 2027-01-17
+  from unesco: https://careers.unesco.org/job/New-Delhi-Senior-National-Project-Officer/1380930357/
+
+[JOB] Re advertisement social behavior change officer no 1 ft havana cuba lacr cuba
+  UNICEF; Cuba; deadline NOT FOUND, check the post
+  from unicef: https://jobs.unicef.org/jobs/re-advertisement-social-behavior-change-officer-no-1-ft-00137733-havana-cuba-lacr-cuba
+
+[JOB] Communication officer no 1 ta 364 days east jerusalem palestine mena state of palestine sop europe central asia middle east and north africa region
+  UNICEF; State of Palestine; deadline NOT FOUND, check the post
+  from unicef: https://jobs.unicef.org/jobs/communication-officer-no-1-ta-364-days-139826-east-jerusalem-palestine-mena-state-of-palestine-sop-europe-central-asia-middle-east-and-north-africa-region
+
+[JOB] Advocacy and communications officer donor visibility no 2 ft tunis tunisia ecamena tunisia europe central asia middle east and north africa region
+  UNICEF; Tunisia; deadline NOT FOUND, check the post
+  from unicef: https://jobs.unicef.org/jobs/advocacy-and-communications-officer-donor-visibility-no-2-ft-00139389-tunis-tunisia-ecamena-tunisia-europe-central-asia-middle-east-and-north-africa-region
+
+[JOB] Communication specialist p 3 ft east jerusalem state of palestine ecamena state of palestine sop europe central asia middle east and north africa region
+  UNICEF; State of Palestine; deadline NOT FOUND, check the post
+  from unicef: https://jobs.unicef.org/jobs/communication-specialist-p-3-ft-128961-east-jerusalem-state-of-palestine-ecamena-state-of-palestine-sop-europe-central-asia-middle-east-and-north-africa-region
+
+[JOB] Programme officer social and environmental safeguarding officer no 2 ft kyiv ukraine ecamena ukraine
+  UNICEF; Ukraine; deadline NOT FOUND, check the post
+  from unicef: https://jobs.unicef.org/jobs/programme-officer-social-and-environmental-safeguarding-officer-no-2-ft-139415-kyiv-ukraine-ecamena-ukraine
+
+[PhD] Job ID: 6568 Extract: 4-year PhD position in invasion biology and macroecology at the University of Vienna. Focus on biodiversity change patterns, statistical modelling, and programming in R. Teaching
+  Bluesky post by tenuretracker.bsky.social; place not given; deadline NOT FOUND, check the post
+  from bluesky: https://bsky.app/profile/tenuretracker.bsky.social/post/3n5lwvle2cp22
+
+[PhD] Extract: PhD position in biodiversity research within EU-funded project ProEcoRice. Fieldwork in Italy, Taiwan, India comparing intercropped vs. traditional rice fields. Focus on soil, plants, pollina
+  Bluesky post by tenuretracker.bsky.social; place not given; deadline NOT FOUND, check the post
+  from bluesky: https://bsky.app/profile/tenuretracker.bsky.social/post/3n5lp4zqqw62u
+
+[JOB] Researcher / Senior Researcher in Fish Ecology
+  Aarhus University (AU); Roskilde (By), Region Sjælland (DK); deadline NOT FOUND, check the post
+  from nature_careers: https://www.nature.com/naturecareers/job/12867912/researcher-senior-researcher-in-fish-ecology/
+
+150 post(s) still open in the feed.
 Full feed: data/opportunities.json on the data branch.
